@@ -18,6 +18,7 @@ Find out more below!
 <div class="home-links">
   <a href="news.qmd"><strong>Latest news</strong><span>Updates, events, and announcements.</span></a>
   <a href="team.qmd"><strong>Meet the team</strong><span>Researchers and steering group</span></a>
+  <a href="ppie.qmd"><strong>Get involved</strong><span>Patient and public involvement and engagement (PPIE).</span></a>
 </div>
 
 [<i class="bi bi-github"></i> TAMER-EHR on GitHub](https://github.com/TAMER-EHR){.github-link}

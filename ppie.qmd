@@ -1,0 +1,34 @@
+---
+title: "Patient and public involvement and engagement (PPIE)"
+---
+  
+## PPIE in TAMER
+  
+Patient and public involvement and engagement (PPIE) means working with patients and members of the public so that their experience and perspectives help to shape our research.
+
+An important reason for using electronic health records (EHR) to study the effects of treatments is to provide evidence for groups of patients often underrepresented in randomised trials, for example women, people from ethnic minority groups and people living with more than one long-term condition.  Involving people with relevant lived experience helps to make sure TAMER's work reflects the people it aims to benefit.
+
+We are setting up a PPIE Group to include people with interest of routinely collected health data and people from communities with lived experience relevant to our two case studies. 
+
+## Learn more
+
+For more information about this PPIE group, please download the advert below. 
+
+[<i class="bi bi-file-earmark-pdf"></i> PPIE advert (PDF)](files/tamer-ppie-poster.pdf){target="_blank" rel="noopener"}
+
+## Express your interest
+
+To get involved, please complete the short form below. If the form doesn't display, you can
+[open it in a new tab](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=oaKtcild7U6xlPh0V3cUngQaxZBYayFDpDF5pwY3Z7JUQllLMkYzRDRRTUI1RVlMSlVBNFpIWlFXTy4u){target="_blank" rel="noopener"}.
+
+```{=html}
+<iframe
+  src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=oaKtcild7U6xlPh0V3cUngQaxZBYayFDpDF5pwY3Z7JUQllLMkYzRDRRTUI1RVlMSlVBNFpIWlFXTy4u&embed=true"
+  width="100%"
+  height="900"
+  frameborder="0"
+  style="border: none;"
+  allowfullscreen
+  title="PPIE expression of interest form">
+</iframe>
+```

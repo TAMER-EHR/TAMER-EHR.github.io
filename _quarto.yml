@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - images/**
+    - files/**
 
 website:
   title: "TAMER Project"
@@ -18,6 +19,8 @@ website:
         href: index.qmd
       - text: "Team"
         href: team.qmd
+      - text: "PPIE"
+        href: ppie.qmd
       - text: "News"
         href: news.qmd
       - text: "Contact"
